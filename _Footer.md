@@ -1,0 +1,1 @@
+**© DrkJar Development 2017** - LinFo Plugin (CC Copyright)
