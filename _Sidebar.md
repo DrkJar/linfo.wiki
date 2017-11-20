@@ -3,7 +3,11 @@
 **DrkJar**
 
 Twitter: @DrkJarDev
+
 Support: dev.drkjar@gmail.com
+
+
+***
 
 
 # Plugin
@@ -11,5 +15,7 @@ Support: dev.drkjar@gmail.com
 **LinFo**
 
 Version: (Not Released)
+
 Testing: True (BETA)
+
 Release Date: (Not Released)
